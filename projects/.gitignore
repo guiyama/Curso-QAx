@@ -1,0 +1,10 @@
+
+# Ignorar arquivos temporarios em todos os projetos
+**/node_modules/
+**/test-results/
+**/playwright-report/
+**/blob-report/
+**/playwright/.cache/
+**/playwright/.auth/
+**/cypress/videos/
+**/cypress/screenshots/
